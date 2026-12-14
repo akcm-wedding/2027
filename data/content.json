@@ -94,11 +94,9 @@
   
 "travel": {
   "parking": "Free overnight parking is available on-site for all guests.",
-  "accessibleParking": "Accessible parking spaces are available close to the venue.",
-  "camping": "Guests staying onsite can walk directly to the venue from the camping fields.",
-  "rail": "The nearest mainline station is Exeter St Davids.",
-  "taxi": "We recommend pre-booking taxis where possible, especially for the return journey after the evening reception.",
-  "road": "Froginwell Vineyard is easily accessible by car and located a short drive from Exeter."
+  "accessibleDropOff": "There is an accessible drop-off point at the entrance.",
+  "camping": "Guests staying on-site can walk directly to the venue from the camping fields.",
+  "taxi": "We recommend pre-booking taxis where possible, especially for the return journey after the evening reception."
 },
   
   "taxis": [
