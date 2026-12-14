@@ -24,8 +24,6 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
        target="_blank"
        rel="noopener noreferrer">RSVP</a>
 
-    <a href="#story">Our Story</a>
-
     <a href="#day">The Big Day</a>
 
     <a href="#bbq">The Day After BBQ</a>
