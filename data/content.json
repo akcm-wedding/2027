@@ -44,32 +44,40 @@
 
   "timeline": [
     {
-      "time": "1:00pm",
+      "time": "01:00pm - 01:15pm",
       "event": "Guests Arrive"
     },
     {
-      "time": "1:30pm",
-      "event": "Ceremony Begins"
+      "time": "01:30pm",
+      "event": "Ceremony"
     },
     {
-      "time": "2:30pm",
-      "event": "Drinks Reception"
+      "time": "02:30pm",
+      "event": "Drinks Reception / Group Photos"
     },
     {
-      "time": "4:00pm",
-      "event": "Wedding Breakfast"
+      "time": "03:30pm",
+      "event": "Dinner"
     },
     {
-      "time": "6:30pm",
+      "time": "04:30pm",
       "event": "Speeches"
     },
     {
-      "time": "8:00pm",
-      "event": "Evening Reception"
+      "time": "05:30pm",
+      "event": "Cake cutting"
     },
     {
-      "time": "12:00am",
-      "event": "Carriages"
+      "time": "07:00pm",
+      "event": "First Dance"
+    },
+    {
+      "time": "07:15pm",
+      "event": "Party"
+    },
+    {
+      "time": "11:45pm",
+      "event": "Farewell"
     }
   ],
 
