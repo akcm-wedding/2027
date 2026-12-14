@@ -121,8 +121,6 @@ ${data.timeline.map(t=>`
 
 <h3>${data.venue.name}</h3>
 
-<p>${data.venue.description}</p>
-
 <p>
 ${data.venue.address}<br>
 ${data.venue.postcode}
