@@ -109,7 +109,7 @@
   }
     
 ],
-  "campingCaravanning": {
+"campingCaravanning": {
   "title": "Camping & Caravanning at Froginwell Vineyard",
   "description": "Stay right in the heart of the celebrations with exclusive camping and caravanning facilities available for our wedding guests.",
   "tentPrice": "£15 per night",
@@ -124,9 +124,8 @@
   "notes": "Additional nights may be available by arrangement with the venue, subject to availability and the Froginwell events calendar.",
   "url": "https://forms.cloud.microsoft/r/eW9RJWbNpY"
 },
-  
-  "accommodation":
-    {
+
+"accommodation": {
   "title": "Hotels in Exeter",
   "description": "For guests who would prefer to stay in a hotel, Exeter offers a range of accommodation options. Explore the link below to find somewhere that suits your preferences and budget.",
   "buttonText": "Browse Hotels in Exeter",
