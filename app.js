@@ -115,7 +115,7 @@ ${data.timeline.map(t=>`
 
 </div>
 
-<h2 id='venue'>🌿 Venue</h2>
+<h2 id='venue'>🍇 Venue 🍇</h2>
 
 <div class='card'>
 
