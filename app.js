@@ -138,29 +138,20 @@ ${data.venue.postcode}
 
 <h2 id="travel">🚗 Travel & Parking 🚗</h2>
 
-<div class='card'>
-<strong>Parking</strong><br>
-${data.travel.parking}
-</div>
+<div class="card">
 
-<div class='card'>
-<strong>Accessible Parking</strong><br>
-${data.travel.accessibleParking}
-</div>
+  <h3>Parking</h3>
+  <p>${data.travel.parking}</p>
 
-<div class='card'>
-<strong>By Rail</strong><br>
-${data.travel.rail}
-</div>
+  <h3>Accessible Drop-Off</h3>
+  <p>${data.travel.accessibleDropOff}</p>
 
-<div class='card'>
-<strong>Taxis</strong><br>
-${data.travel.taxi}
-</div>
+  <h3>Camping Access</h3>
+  <p>${data.travel.camping}</p>
 
-<div class='card'>
-<strong>By Road</strong><br>
-${data.travel.road}
+  <h3>Taxis</h3>
+  <p>${data.travel.taxi}</p>
+
 </div>
 
 <h2 id='stay'>Accommodation</h2>
