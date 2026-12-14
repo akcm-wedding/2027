@@ -526,3 +526,26 @@ html{
   }
 
 }
+/* Force wedding names onto separate lines on mobile */
+
+@media screen and (max-width:768px){
+
+  .hero .couple-names{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:0;
+  }
+
+  .hero .couple-names span{
+    display:block;
+    width:100%;
+    text-align:center;
+  }
+
+  .hero .couple-names .ampersand{
+    font-size:0.65em;
+    margin:8px 0;
+  }
+
+}
