@@ -32,7 +32,36 @@ ${data.timeline.map(t=>`
 
 </div>
 
-<h2>The Day After</h2><div class='card'><strong>${data.bbq.date}</strong><br>${data.bbq.time}<br><br>${data.bbq.description}</div>
+<h2 id="bbq">🌸 The Day After</h2>
+
+<div class="bbq-card">
+
+  <div class="bbq-decoration">❀</div>
+
+  <p class="bbq-date">
+    ${data.bbq.date}
+  </p>
+
+  <h3>${data.bbq.title}</h3>
+
+  <div class="bbq-time">
+    ${data.bbq.time}
+  </div>
+
+  <p class="bbq-description">
+    ${data.bbq.description}
+  </p>
+
+  <p class="bbq-reminder">
+    Please let us know if you'll be joining us
+    when completing your wedding RSVP.
+  </p>
+
+  <a class="btn" href="${data.rsvp.url}" target="_blank" rel="noopener noreferrer">
+    RSVP for the BBQ
+  </a>
+
+</div>
 
 <h2 id='venue'>🌿 Venue</h2>
 
