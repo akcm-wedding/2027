@@ -210,7 +210,7 @@ ${data.accommodation.map(h=>`
 </div>
 `).join('')}
 
-<h2>Gallery</h2><div class='gallery'>${data.gallery.map(g=>`<img src='${g}'>`).join('')}</div>
+<h2 id="gallery">Gallery</h2><div class='gallery'>${data.gallery.map(g=>`<img src='${g}'>`).join('')}</div>
 
 <h2 id="faq">Frequently Asked Questions</h2>
 
