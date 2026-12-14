@@ -58,7 +58,7 @@ ${data.timeline.map(t=>`
   </p>
 
   <a class="btn" href="${data.rsvp.url}" target="_blank" rel="noopener noreferrer">
-    RSVP for the BBQ
+    Wedding & BBQ RSVP
   </a>
 
 </div>
