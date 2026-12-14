@@ -112,7 +112,67 @@ h2{
 .card p{
   margin-bottom:12px;
 }
+/* Day After BBQ */
 
+.bbq-card{
+  background:#f9edf0;
+  border:1px solid #e8c9d2;
+  border-radius:24px;
+  padding:45px 30px;
+  text-align:center;
+  margin:25px 0 50px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.06);
+}
+
+.bbq-decoration{
+  font-size:2.5rem;
+  color:#d99aae;
+  margin-bottom:15px;
+}
+
+.bbq-date{
+  color:#7e9270;
+  font-weight:600;
+  letter-spacing:1px;
+}
+
+.bbq-card h3{
+  font-size:2rem;
+  color:#7e9270;
+  margin:15px 0;
+}
+
+.bbq-time{
+  display:inline-block;
+  background:white;
+  padding:12px 25px;
+  border-radius:30px;
+  font-weight:600;
+  color:#7e9270;
+  margin:15px 0;
+}
+
+.bbq-description{
+  max-width:600px;
+  margin:20px auto;
+  line-height:1.8;
+}
+
+.bbq-reminder{
+  font-size:0.9rem;
+  color:#666;
+  margin-top:20px;
+}
+
+@media(max-width:768px){
+  .bbq-card{
+    padding:30px 20px;
+  }
+
+  .bbq-card h3{
+    font-size:1.6rem;
+  }
+}
 .timeline{
   margin-top:20px;
 }
