@@ -200,15 +200,22 @@ ${data.travel.road}
 
 <h3>🏨 Nearby Accommodation</h3>
 
-${data.accommodation.map(h=>`
-<div class='card hotel'>
-  <h3>${h.name}</h3>
-  <p>${h.description}</p>
-  <a class='btn' href='${h.website}'>
-    View Accommodation
+<div class="card hotel-card">
+
+  <h3>🏨 ${data.accommodation.title}</h3>
+
+  <p>${data.accommodation.description}</p>
+
+  <a
+    class="btn"
+    href="${data.accommodation.website}"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    ${data.accommodation.buttonText}
   </a>
+
 </div>
-`).join('')}
 
 <h2 id="gallery">Gallery</h2><div class='gallery'>${data.gallery.map(g=>`<img src='${g}'>`).join('')}</div>
 
