@@ -263,4 +263,45 @@ ${data.accommodation.map(h=>`
 
 </div>
 
-<h2>Photo Sharing</h2><div class='card'><a class='btn' href='${data.photoSharing.url}'>Share Photos</a></div><h2>Contact</h2><div class='card'>${data.contact.email}</div></div><footer><h2>${data.couple}</h2><p>Froginwell Vineyard • 12 June 2027</p></footer>`})
+<h2>Photo Sharing</h2><div class='card'><a class='btn' href='${data.photoSharing.url}'>Share Photos</a></div><h2>Contact</h2><div class='card'>${data.contact.email}</div></div><footer><h2>${data.couple}</h2><p>Froginwell Vineyard • 12 June 2027</p>
+
+</footer>`;
+
+// Mobile hamburger menu
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+function closeMenu() {
+  navLinks.classList.remove("active");
+  menuToggle.setAttribute("aria-expanded", "false");
+}
+
+menuToggle.addEventListener("click", function() {
+
+  const isOpen = navLinks.classList.toggle("active");
+
+  menuToggle.setAttribute(
+    "aria-expanded",
+    String(isOpen)
+  );
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click", function() {
+    closeMenu();
+  });
+
+});
+
+document.addEventListener("keydown", function(event) {
+
+  if(event.key === "Escape") {
+    closeMenu();
+  }
+
+});
+
+});
