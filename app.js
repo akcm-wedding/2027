@@ -84,7 +84,7 @@ ${data.timeline.map(t=>`
 
 </div>
 
-<h2 id="bbq">🌸 The Day After</h2>
+<h2 id="bbq">🌸 The Day After 🌸</h2>
 
 <div class="bbq-card">
 
