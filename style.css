@@ -110,6 +110,27 @@ h2{
 .card p{
   margin-bottom:12px;
 }
+
+/* Contact Email */
+
+.contact-email{
+  color:#596b50;
+  font-weight:600;
+  text-decoration:none;
+  font-size:1.1rem;
+  overflow-wrap:anywhere;
+}
+
+.contact-email:hover{
+  color:#c9a86a;
+  text-decoration:underline;
+}
+
+.contact-email:focus-visible{
+  outline:3px solid #c9a86a;
+  outline-offset:4px;
+}
+
 /* Day After BBQ */
 
 .bbq-card{
