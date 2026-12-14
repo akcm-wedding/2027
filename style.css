@@ -209,7 +209,23 @@ h2{
   border:2px solid var(--sage);
   background:#f8fbf7;
 }
+.hotel-card{
+  background:#faf8f5;
+  border:1px solid #e8c9d2;
+  border-radius:18px;
+  padding:30px;
+  margin-top:30px;
+}
 
+.hotel-card h3{
+  color:#596b50;
+  margin-bottom:15px;
+}
+
+.hotel-card p{
+  line-height:1.8;
+  margin-bottom:15px;
+}
 .btn{
   display:inline-block;
   padding:14px 28px;
