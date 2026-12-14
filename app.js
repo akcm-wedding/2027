@@ -198,8 +198,6 @@ ${data.travel.road}
   </a>
 </div>
 
-<h3>🏨 Nearby Accommodation</h3>
-
 <div class="card hotel-card">
 
   <h3>🏨 ${data.accommodation.title}</h3>
