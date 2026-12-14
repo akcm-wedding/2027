@@ -48,7 +48,11 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
 
 <div class="hero"><div class="overlay">
 
-<h1>${data.couple}</h1>
+<h1 class="couple-names">
+  <span>Charlotte</span>
+  <span class="ampersand">&amp;</span>
+  <span>Alex</span>
+</h1>
 
 <h2>${data.homepage.title}</h2>
 
