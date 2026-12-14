@@ -471,3 +471,32 @@ html{
   }
 
 }
+/* Wedding names - desktop */
+
+.couple-names{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+}
+
+/* Wedding names - mobile */
+
+@media(max-width:768px){
+
+  .couple-names{
+    flex-direction:column;
+    gap:0;
+    line-height:1.15;
+  }
+
+  .couple-names span{
+    display:block;
+  }
+
+  .couple-names .ampersand{
+    font-size:0.65em;
+    margin:8px 0;
+  }
+
+}
