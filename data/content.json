@@ -150,56 +150,76 @@
     "images/gallery4.jpg"
   ],
 
-  "faq": [
-    {
-      "question": "What is the dress code?",
-      "answer": "Formal attire. We'd love everyone to dress up and celebrate with us."
-    },
-    {
-      "question": "How far is the venue from Exeter?",
-      "answer": "Froginwell Vineyard is a short drive from Exeter and nearby accommodation options."
-    },
-    {
-      "question": "Can I bring children?",
-      "answer": "Please refer to your invitation. Unfortunately, we're unable to accommodate guests beyond those named."
-    },
-    {
-      "question": "What if I have dietary requirements?",
-      "answer": "Please include any dietary requirements when completing your RSVP."
-    },
-    {
-      "question": "Is there parking available?",
-      "answer": "Yes. Complimentary on-site parking is available."
-    },
-    {
-      "question": "Can I leave my car overnight?",
-      "answer": "Yes, overnight parking is allowed in the front field."      
-    },
-    {
-      "question": "Can I camp at the venue?",
-      "answer": "Yes. Exclusive camping and caravanning facilities will be available for our wedding guests. Details can be found in the Accommodation section."
-    },
-    {
-      "question": "Do I need to book camping / caravanning separately?",
-      "answer": "Please submit a request via our dedicated Camping & Caravanning request form, and we will handle the booking with Froginwell Vineyard directly. Please note that caravanning spots are limtied and allocated on a first come, first served basis."
-    },
-    {
-      "question": "What happens if it rains?",
-      "answer": "The venue has excellent indoor facilities, so the celebrations will continue whatever the weather."
-    },
-    {
-      "question": "What time does the reception finish?",
-      "answer": "The reception will offically finish at midnight, but live music will stop at 11pm."
-    },
-    {
-      "question": "Can I take photographs during the ceremony?",
-      "answer": "We do kindly ask that people don't take photos during the ceremony, as we have hired a professional photographer. All photos will be made available via this website after the wedding. We encourage you to take photos at all other times!"
-    },
-    {
-      "question": "Do I need to RSVP for the BBQ?",
-      "answer": "Yes please. You'll find a question about the BBQ within the RSVP form."
-    }
-  ],
+ "faq": [
+  {
+    "question": "What time should I arrive?",
+    "answer": "Please arrive from 1:00pm, ready for the ceremony at 1:30pm."
+  },
+  {
+    "question": "What is the dress code?",
+    "answer": "Formal attire. We'd love everyone to dress up and celebrate with us."
+  },
+  {
+    "question": "Can I bring children?",
+    "answer": "Please refer to your invitation. Unfortunately, we're unable to accommodate additional guests beyond those named."
+  },
+  {
+    "question": "What if I have dietary requirements?",
+    "answer": "Please include any dietary requirements when completing your wedding RSVP."
+  },
+  {
+    "question": "What time does the reception finish?",
+    "answer": "Carriages are scheduled for midnight."
+  },
+  {
+    "question": "Is parking available?",
+    "answer": "Free on-site parking is available at Froginwell Vineyard."
+  },
+  {
+    "question": "Should I book a taxi in advance?",
+    "answer": "We recommend pre-booking taxis, particularly for your journey home after the evening reception."
+  },
+  {
+    "question": "What is the nearest railway station?",
+    "answer": "Exeter St Davids is a mainline railway station serving Exeter. Guests should arrange their onward journey to Froginwell Vineyard."
+  },
+  {
+    "question": "Can I camp or bring a caravan?",
+    "answer": "Yes! Two camping fields will be reserved exclusively for our wedding guests. Please visit the Accommodation section for further information."
+  },
+  {
+    "question": "How much does camping cost?",
+    "answer": "Tent pitches cost £15 per night, while caravan pitches with electric hook-up cost £25 per night."
+  },
+  {
+    "question": "Are showers and toilets available?",
+    "answer": "Yes. Toilet facilities and one shared shower will be available."
+  },
+  {
+    "question": "How do I request a camping or caravan pitch?",
+    "answer": "Please complete the separate Camping & Caravanning Request Form linked in the Accommodation section."
+  },
+  {
+    "question": "Can I stay for additional nights?",
+    "answer": "Additional nights may be available by arrangement with Froginwell Vineyard, subject to confirmation from the venue."
+  },
+  {
+    "question": "When is the BBQ?",
+    "answer": "Sunday 13 June 2027, from 12:00pm until 4:00pm."
+  },
+  {
+    "question": "Where will the BBQ take place?",
+    "answer": "Further details, including the location, will be shared closer to the wedding."
+  },
+  {
+    "question": "Do I need to RSVP for the BBQ?",
+    "answer": "Yes please! You can indicate whether you're attending the BBQ when completing your wedding RSVP."
+  },
+  {
+    "question": "Do you have a wedding gift list?",
+    "answer": "Your presence at our wedding is the greatest gift we could ask for. We're simply looking forward to celebrating with our favourite people. However, if you would like to give us something, a contribution towards our honeymoon would be very much appreciated."
+  }
+],
 
   "photoSharing": {
     "title": "Photo Sharing",
