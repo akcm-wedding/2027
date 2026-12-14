@@ -43,7 +43,7 @@ body{
 .overlay{
   background:rgba(255,255,255,0.22);
   backdrop-filter:blur(12px);
-  color:white;
+  color:#596b50;
   padding:50px;
   border-radius:24px;
   max-width:700px;
@@ -70,7 +70,7 @@ body{
 }
 
 .hero h2{
-  color:white;
+  color:#596b50;
   font-size:2rem;
   margin-top:15px;
   margin-bottom:15px;
