@@ -44,7 +44,7 @@
 
   "timeline": [
     {
-      "time": "01:00pm - 01:15pm",
+      "time": "01:00pm",
       "event": "Guests Arrive"
     },
     {
@@ -69,11 +69,7 @@
     },
     {
       "time": "07:00pm",
-      "event": "First Dance"
-    },
-    {
-      "time": "07:15pm",
-      "event": "Party"
+      "event": "First Dance & Party"
     },
     {
       "time": "11:45pm",
