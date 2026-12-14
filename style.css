@@ -230,6 +230,11 @@ h2{
   border:2px solid var(--sage);
   background:#f8fbf7;
 }
+/* Spacing between camping facilities and notes */
+
+.camping-card ul{
+  margin-bottom:30px;
+}
 .hotel-card{
   background:#faf8f5;
   border:1px solid #e8c9d2;
