@@ -162,4 +162,57 @@ ${data.accommodation.map(h=>`
 </div>
 `).join('')}
 
-<h2>Gallery</h2><div class='gallery'>${data.gallery.map(g=>`<img src='${g}'>`).join('')}</div><h2 id='faq'>FAQ</h2>${data.faq.map(f=>`<details><summary>${f.question}</summary><p>${f.answer}</p></details>`).join('')}<h2>Photo Sharing</h2><div class='card'><a class='btn' href='${data.photoSharing.url}'>Share Photos</a></div><h2>Contact</h2><div class='card'>${data.contact.email}</div></div><footer><h2>${data.couple}</h2><p>Froginwell Vineyard • 12 June 2027</p></footer>`})
+<h2>Gallery</h2><div class='gallery'>${data.gallery.map(g=>`<img src='${g}'>`).join('')}</div>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<div class="faq-section">
+
+  <h3>💍 Wedding Day</h3>
+
+  ${data.faq.slice(0,5).map(f=>`
+    <details>
+      <summary>${f.question}</summary>
+      <p>${f.answer}</p>
+    </details>
+  `).join('')}
+
+  <h3>🚗 Travel & Parking</h3>
+
+  ${data.faq.slice(5,8).map(f=>`
+    <details>
+      <summary>${f.question}</summary>
+      <p>${f.answer}</p>
+    </details>
+  `).join('')}
+
+  <h3>🏕 Accommodation</h3>
+
+  ${data.faq.slice(8,13).map(f=>`
+    <details>
+      <summary>${f.question}</summary>
+      <p>${f.answer}</p>
+    </details>
+  `).join('')}
+
+  <h3>🍖 The Day After BBQ</h3>
+
+  ${data.faq.slice(13,16).map(f=>`
+    <details>
+      <summary>${f.question}</summary>
+      <p>${f.answer}</p>
+    </details>
+  `).join('')}
+
+  <h3>🎁 Wedding Gifts</h3>
+
+  ${data.faq.slice(16,17).map(f=>`
+    <details>
+      <summary>${f.question}</summary>
+      <p>${f.answer}</p>
+    </details>
+  `).join('')}
+
+</div>
+
+<h2>Photo Sharing</h2><div class='card'><a class='btn' href='${data.photoSharing.url}'>Share Photos</a></div><h2>Contact</h2><div class='card'>${data.contact.email}</div></div><footer><h2>${data.couple}</h2><p>Froginwell Vineyard • 12 June 2027</p></footer>`})
