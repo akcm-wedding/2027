@@ -249,6 +249,55 @@ summary{
   font-weight:bold;
 }
 
+/* FAQ Categories */
+
+.faq-section{
+  max-width:900px;
+  margin:30px auto;
+}
+
+.faq-section h3{
+  color:var(--sage);
+  font-size:1.5rem;
+  margin-top:40px;
+  margin-bottom:20px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--pink);
+}
+
+.faq-section details{
+  background:white;
+  border:1px solid #eee8e2;
+  border-radius:12px;
+  padding:18px 20px;
+  margin-bottom:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.04);
+}
+
+.faq-section summary{
+  cursor:pointer;
+  font-weight:600;
+  color:#596b50;
+}
+
+.faq-section details p{
+  margin-top:15px;
+  line-height:1.7;
+}
+
+@media(max-width:768px){
+
+  .faq-section h3{
+    font-size:1.3rem;
+  }
+
+  .faq-section details{
+    padding:15px;
+  }
+
+}
+
+
 footer{
   text-align:center;
   padding:60px 20px 120px;
