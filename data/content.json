@@ -112,16 +112,14 @@
 "campingCaravanning": {
   "title": "Camping & Caravanning at Froginwell Vineyard",
   "description": "Stay right in the heart of the celebrations with exclusive camping and caravanning facilities available for our wedding guests.",
-  "tentPrice": "£15 per night",
-  "caravanPrice": "£25 per night",
-  "electricHookupsAvailable": 9,
+  "tentPrice": "£15",
+  "caravanPrice": "£25 with electric hook-up, £20 without",
+  "electricHookupsAvailable": 5,
   "facilities": [
-    "Exclusive wedding guest camping fields",
+    "Exclusive wedding guest camping field",
     "Toilet facilities",
-    "One shared shower",
-    "9 electric hook-ups"
   ],
-  "notes": "Additional nights may be available by arrangement with the venue, subject to availability and the Froginwell events calendar.",
+  "notes": "Please note that this is available for the night of the wedding only. There are no shower facilities available.",
   "url": "https://forms.cloud.microsoft/r/eW9RJWbNpY"
 },
 
