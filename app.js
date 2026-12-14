@@ -66,7 +66,7 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
 
 <div class="tile"><strong>${days}</strong><br>Days Until We Say "I Do"</div></div><a class="btn" href="${data.rsvp.url}">RSVP Now</a></div></div><div class="section"><h2 id="story">Our Story</h2><div class="card">${data.story.content}</div>
 
-<h2 id="day">🍷 The Big Day</h2>
+<h2 id="day">🥂 The Big Day 🥂</h2>
 
 <div class="timeline">
 
