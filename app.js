@@ -1,4 +1,52 @@
-fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(data.date);const now=new Date();const diff=target-now;const days=Math.max(0,Math.floor(diff/86400000));document.getElementById('app').innerHTML=`<div class="nav"><a href="#story">Story</a><a href="#day">The Day</a><a href="#venue">Venue</a><a href="#stay">Stay</a><a href="#faq">FAQ</a></div><div class="hero"><div class="overlay">
+fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(data.date);const now=new Date();const diff=target-now;const days=Math.max(0,Math.floor(diff/86400000));document.getElementById('app').innerHTML=`
+
+<nav class="nav" aria-label="Main navigation">
+
+  <div class="nav-header">
+    <a href="#" class="nav-brand">Charlotte & Alex</a>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="navLinks">
+      ☰ Menu
+    </button>
+  </div>
+
+  <div class="nav-links" id="navLinks">
+
+    <a href="#">Home</a>
+
+    <a href="${data.rsvp.url}"
+       target="_blank"
+       rel="noopener noreferrer">RSVP</a>
+
+    <a href="#story">Our Story</a>
+
+    <a href="#day">The Big Day</a>
+
+    <a href="#bbq">The Day After BBQ</a>
+
+    <a href="#venue">Venue</a>
+
+    <a href="#travel">Travel & Parking</a>
+
+    <a href="#stay">Accommodation</a>
+
+    <a href="#gallery">Gallery</a>
+
+    <a href="#faq">FAQ</a>
+
+    <a href="#contact">Contact</a>
+
+  </div>
+
+</nav>
+
+<div class="hero"><div class="overlay">
 
 <h1>${data.couple}</h1>
 
