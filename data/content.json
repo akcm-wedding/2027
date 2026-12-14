@@ -88,7 +88,6 @@
   "name": "Froginwell Vineyard",
   "address": "Froginwell Lane, Woodbury Salterton, Exeter",
   "postcode": "EX5 1EP",
-  "description": "Nestled in the beautiful Devon countryside, Froginwell Vineyard provides the perfect backdrop for our wedding celebration. Surrounded by a vineyard, apple orchard, and 4 acres of wildflower meadow, it immediately felt like the perfect place for us to celebrate our special day.",
   "arrival": "Please aim to arrive at 1:00pm and allow extra time when travelling as country roads can be busy, especially during summer weekends.",
   "mapsUrl": "https://maps.app.goo.gl/wci38MRkhHRX3jQM8"
 },
@@ -160,11 +159,11 @@
   },
   {
     "question": "What time does the reception finish?",
-    "answer": "Carriages are scheduled for midnight."
+    "answer": "The receptions finishes at 11:45pm. All guests must be offsite by midnight."
   },
   {
     "question": "Is parking available?",
-    "answer": "Free on-site parking is available at Froginwell Vineyard."
+    "answer": "Free on-site, overnight parking is available at Froginwell Vineyard."
   },
   {
     "question": "Should I book a taxi in advance?",
