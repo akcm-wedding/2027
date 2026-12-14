@@ -127,20 +127,11 @@
   
   "accommodation": [
     {
-      "name": "The Devon Hotel",
-      "description": "A comfortable hotel located within easy reach of Froginwell Vineyard.",
-      "website": "ADD_BOOKING_LINK_HERE"
-    },
-    {
-      "name": "The Cridford Inn",
-      "description": "A charming countryside inn with character and a warm welcome.",
-      "website": "ADD_BOOKING_LINK_HERE"
-    },
-    {
-      "name": "Hunters Moon Hotel",
-      "description": "Comfortable accommodation with convenient access to the venue and surrounding area.",
-      "website": "ADD_BOOKING_LINK_HERE"
-    }
+  "title": "Hotels in Exeter",
+  "description": "For guests who would prefer to stay in a hotel, Exeter offers a range of accommodation options. Explore the link below to find somewhere that suits your preferences and budget.",
+  "buttonText": "Browse Hotels in Exeter",
+  "website": "https://www.tripadvisor.co.uk/Hotels-g186254-Exeter_Devon_England-Hotels.html"
+}
   ],
 
   "gallery": [
