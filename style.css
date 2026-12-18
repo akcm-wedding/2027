@@ -1,9 +1,21 @@
+/* Charlotte & Alex - Wedding Colours */
+
 :root{
-  --sage:#93a58a;
-  --gold:#c9a86a;
-  --ivory:#faf8f5;
+  --sage:#93A58A;
+  --sage-dark:#596B50;
+  --sage-light:#F3F7F1;
+
+  --blush:#E8C9D2;
+  --blush-light:#F9EDF0;
+
+  --ivory:#FAF8F5;
+  --gold:#C9A86A;
+
   --text:#333333;
-  --pink:#e8c9d2;
+  --white:#FFFFFF;
+
+  --card-radius:18px;
+  --card-shadow:0 4px 16px rgba(0,0,0,0.06);
 }
 
 *{
