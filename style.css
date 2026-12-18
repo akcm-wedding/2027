@@ -135,7 +135,12 @@ h2{
   margin-bottom:24px;
   line-height:1.3;
 }
-
+/* Delicate blush-pink heading dividers */
+section h2{
+  padding-bottom:14px;
+  border-bottom:1px solid var(--blush);
+  margin-bottom:30px;
+}
 /* Standard wedding information cards */
 .card{
   background:var(--white);
@@ -628,4 +633,13 @@ html{
     margin:8px 0;
   }
 
+}
+/* Mobile section dividers */
+@media(max-width:768px){
+
+  .section h2{
+    padding-bottom:12px;
+    margin-bottom:24px;
+  }
+  
 }
