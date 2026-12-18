@@ -265,8 +265,6 @@ ${data.venue.postcode}
   📧 ${data.contact.email}
 </a>
 </div>
-</div></a>
-</div>
 </div>
 
 <footer class="wedding-footer">
