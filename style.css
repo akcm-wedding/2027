@@ -1,7 +1,7 @@
 
 /* =========================================
    CHARLOTTE & ALEX WEDDING WEBSITE
-   Clean, consistent stylesheet
+   Master Stylesheet
    ========================================= */
 
 /* 1. Design variables */
@@ -10,6 +10,8 @@
   --sage: #93A58A;
   --sage-dark: #596B50;
   --sage-light: #F3F7F1;
+  --seafoam: #EAF4F1;
+  --seafoam-border: #B8D3C8;
 
   --blush: #E8C9D2;
   --blush-light: #F9EDF0;
@@ -177,8 +179,6 @@ h2 {
   font-weight: 400;
 }
 
-/* Consistent separation between major sections */
-
 .section > h2:not(:first-child) {
   margin-top: 42px;
 }
@@ -206,14 +206,14 @@ h2 {
 .card h3,
 .hotel-card h3 {
   color: var(--sage-dark);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   line-height: 1.4;
 }
 
 .card p,
 .hotel-card p {
-  line-height: 1.75;
-  margin-bottom: 16px;
+  line-height: 1.7;
+  margin-bottom: 14px;
 }
 
 .card p:last-child,
@@ -230,7 +230,7 @@ h2 {
 
   min-height: 46px;
   padding: 13px 26px;
-  margin-top: 18px;
+  margin-top: 16px;
 
   background: var(--gold);
   color: var(--white);
@@ -283,7 +283,7 @@ h2 {
   box-shadow: none;
 }
 
-/* Legacy text timeline styles */
+/* Optional text timeline styling */
 
 .timeline {
   margin-top: 12px;
@@ -312,93 +312,87 @@ h2 {
   border-bottom: none;
 }
 
-/* 11. Day After BBQ */
-/* The Day After - Sea Swim */
-/* Full-width descriptions in Day After cards */
+/* 11. Day After - Shared activity styling */
+
+.sea-swim-card,
+.bbq-card {
+  text-align: left;
+}
+
+/* Shared compact headings */
+
+.sea-swim-card h3,
+.bbq-card h3 {
+  color: var(--sage-dark);
+  font-size: 1.7rem;
+  line-height: 1.3;
+  margin: 6px 0 8px;
+}
+
+/* Shared dates */
+
+.sea-swim-date,
+.bbq-date {
+  color: var(--sage-dark);
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+/* Shared compact time badges */
+
+.sea-swim-time,
+.bbq-time {
+  display: inline-block;
+  background: var(--white);
+  color: var(--sage-dark);
+
+  padding: 8px 20px;
+  border-radius: 30px;
+
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+/* Shared full-width descriptions */
 
 .sea-swim-description,
 .bbq-description {
   width: 100%;
   max-width: none;
-  margin: 12px 0;
-  line-height: 1.7;
+  margin: 8px 0;
+  line-height: 1.6;
 }
+
+/* 12. Sea Swim */
+
 .sea-swim-card {
-  background: #EAF4F1;
-  border: 1px solid #B8D3C8;
-  text-align: left;
+  background: var(--seafoam);
+  border: 1px solid var(--seafoam-border);
 }
 
-.sea-swim-card h3 {
-  color: var(--sage-dark);
-  font-size: 1.8rem;
-  margin-bottom: 14px;
-}
+/* 13. Day After BBQ */
 
-.sea-swim-date {
-  color: var(--sage-dark);
-  font-weight: 600;
-}
-
-.sea-swim-time {
-  display: inline-block;
-  background: var(--white);
-  color: var(--sage-dark);
-  padding: 12px 25px;
-  border-radius: 30px;
-  font-weight: 600;
-  margin: 15px 0;
-}
-
-@media (max-width:768px) {
-  .sea-swim-card h3 {
-    font-size: 1.6rem;
-  }
-}
 .bbq-card {
   background: var(--blush-light);
   border-color: var(--blush);
-  text-align: left;
-}
-
-.bbq-date {
-  color: var(--sage-dark);
-  font-weight: 600;
-  letter-spacing: 1px;
-}
-
-.bbq-card h3 {
-  font-size: 2rem;
-  color: var(--sage-dark);
-  margin: 15px 0;
-}
-
-.bbq-time {
-  display: inline-block;
-  background: var(--white);
-  padding: 12px 25px;
-  border-radius: 30px;
-
-  font-weight: 600;
-  color: var(--sage-dark);
-  margin: 15px 0;
 }
 
 .bbq-location,
 .bbq-parking {
-  max-width: 650px;
-  margin: 20px auto 0;
+  width: 100%;
+  max-width: none;
+  margin: 12px 0 0;
   line-height: 1.7;
   color: var(--sage-dark);
 }
 
 .bbq-reminder {
-  margin-top: 20px;
+  margin-top: 12px;
   font-size: 0.9rem;
   color: #666666;
 }
 
-/* 12. Camping and caravanning */
+/* 14. Camping and caravanning */
 
 .camping-card {
   background: #F8FBF7;
@@ -406,14 +400,14 @@ h2 {
 }
 
 .camping-card ul {
-  margin: 14px 0 30px 24px;
+  margin: 14px 0 24px 24px;
 }
 
 .camping-card li {
   margin-bottom: 7px;
 }
 
-/* 13. Hotels in Exeter */
+/* 15. Hotels in Exeter */
 
 .hotel-card {
   background: var(--ivory);
@@ -424,7 +418,7 @@ h2 {
   color: var(--sage-dark);
 }
 
-/* 14. Photo gallery */
+/* 16. Photo gallery */
 
 .gallery {
   display: grid;
@@ -440,7 +434,7 @@ h2 {
   border-radius: 12px;
 }
 
-/* 15. FAQ */
+/* 17. FAQ */
 
 .faq-section {
   max-width: 900px;
@@ -482,7 +476,7 @@ summary,
   line-height: 1.7;
 }
 
-/* 16. Contact */
+/* 18. Contact */
 
 .contact-email {
   color: var(--sage-dark);
@@ -502,7 +496,7 @@ summary,
   outline-offset: 4px;
 }
 
-/* 17. Navigation */
+/* 19. Navigation */
 
 .nav {
   position: sticky;
@@ -567,7 +561,7 @@ summary,
   outline-offset: 3px;
 }
 
-/* 18. Footer */
+/* 20. Footer */
 
 .wedding-footer {
   text-align: center;
@@ -604,7 +598,7 @@ summary,
   font-style: italic;
 }
 
-/* 19. Desktop */
+/* 21. Desktop */
 
 @media (min-width:769px) {
 
@@ -620,7 +614,7 @@ summary,
 
 }
 
-/* 20. Mobile */
+/* 22. Mobile */
 
 @media (max-width:768px) {
 
@@ -645,7 +639,7 @@ summary,
   .card,
   .bbq-card,
   .hotel-card {
-    padding: 22px;
+    padding: 18px;
   }
 
   /* Mobile hero */
@@ -707,10 +701,16 @@ summary,
     min-width: auto;
   }
 
-  /* BBQ */
+  /* Day After cards */
 
+  .sea-swim-card,
+  .bbq-card {
+    padding: 18px;
+  }
+
+  .sea-swim-card h3,
   .bbq-card h3 {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
   }
 
   /* FAQ */
@@ -762,7 +762,7 @@ summary,
 
 }
 
-/* 21. Small mobile screens */
+/* 23. Small mobile screens */
 
 @media (max-width:380px) {
 
@@ -785,7 +785,7 @@ summary,
 
 }
 
-/* 22. Reduced motion preference */
+/* 24. Reduced motion */
 
 @media (prefers-reduced-motion:reduce) {
 
@@ -797,19 +797,4 @@ summary,
     transition: none;
   }
 
-}
-/* Consistent alignment for Day After cards */
-
-.sea-swim-description,
-.bbq-description,
-.bbq-location,
-.bbq-parking {
-  margin-left: 0;
-  margin-right: 0;
-}
-
-.sea-swim-time,
-.bbq-time {
-  margin-left: 0;
-  margin-right: 0;
 }
