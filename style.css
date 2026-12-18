@@ -730,3 +730,10 @@ summary,
   }
 
 }
+/* Refined mobile countdown */
+
+@media (max-width:768px){
+  .count strong{
+    font-size:1.8rem;
+  }
+}
