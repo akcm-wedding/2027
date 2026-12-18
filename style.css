@@ -316,33 +316,10 @@ h2 {
 /* The Day After - Sea Swim */
 /* Delicate outline wave */
 
-.outline-wave {
-  display: block;
-  width: 55px;
-  height: 22px;
-  margin: 0 auto;
-
-  background:
-    radial-gradient(
-      ellipse 12px 9px at 12px 0,
-      transparent 10px,
-      var(--sage-dark) 10.5px,
-      var(--sage-dark) 11.5px,
-      transparent 12px
-    ) repeat-x;
-
-  background-size: 24px 22px;
-  background-position: 0 8px;
-}
 .sea-swim-card {
   background: #EAF4F1;
   border: 1px solid #B8D3C8;
   text-align: center;
-}
-
-.sea-swim-decoration {
-  font-size: 2rem;
-  margin-bottom: 12px;
 }
 
 .sea-swim-card h3 {
