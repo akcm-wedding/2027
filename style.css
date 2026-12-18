@@ -93,14 +93,41 @@ background-color:#FAF8F5;
   font-size:1.2rem;
 }
 
+/* Consistent section spacing */
 section{
   max-width:1100px;
-  margin:auto;
-  padding:80px 30px;
+  margin:0 auto;
+  padding:70px 24px;
+}
+
+/* Consistent content spacing */
+.card p{
+  line-height:1.75;
+  margin-bottom:16px;
+}
+
+.card h3{
+  color:var(--sage-dark);
+  margin-bottom:14px;
+}
+
+@media(max-width:768px){
+
+  section{
+    padding:45px 20px;
+  }
+
+  .card{
+    padding:22px;
+  }
+
+  h2{
+    font-size:1.7rem;
+  }
+
 }
 
 /* Section headings */
-
 h2{
   color:var(--sage-dark);
   font-size:2rem;
