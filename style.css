@@ -798,3 +798,27 @@ summary,
   }
 
 }
+/* Consistent spacing above card buttons */
+
+.card > .btn,
+.hotel-card > .btn {
+  margin-top: 8px;
+}
+
+/* Reduce spacing beneath text before buttons */
+
+.card > p:has(+ .btn),
+.hotel-card > p:has(+ .btn) {
+  margin-bottom: 4px;
+}
+
+/* Photo Sharing card */
+
+.card:has(> .btn:only-child) {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.card > .btn:only-child {
+  margin-top: 0;
+}
