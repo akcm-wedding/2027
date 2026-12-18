@@ -373,7 +373,7 @@ h2 {
 
 .camping-card {
   background: #F8FBF7;
-  border: 2px solid var(--sage);
+  border: 1px solid var(--sage);
 }
 
 .camping-card ul {
