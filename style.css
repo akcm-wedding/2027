@@ -99,19 +99,24 @@ section{
   padding:80px 30px;
 }
 
+/* Section headings */
+
 h2{
-  color:var(--sage);
-  margin-bottom:25px;
-  font-size:2.2rem;
+  color:var(--sage-dark);
+  font-size:2rem;
   font-weight:700;
+  margin-bottom:24px;
+  line-height:1.3;
 }
 
+/* Standard wedding information cards */
 .card{
-  background:white;
-  border-radius:16px;
-  padding:20px;
-  margin:15px 0;
-  box-shadow:0 4px 12px rgba(0,0,0,.08);
+  background:var(--white);
+  border-radius:var(--card-radius);
+  padding:28px;
+  margin:18px 0;
+  box-shadow:var(--card-shadow);
+  border:1px solid #EEE8E2;
 }
 
 .card h3{
@@ -276,19 +281,37 @@ h2{
   line-height:1.8;
   margin-bottom:15px;
 }
+
+/* Wedding buttons */
 .btn{
-  display:inline-block;
-  padding:14px 28px;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  min-height:46px;
+  padding:13px 26px;
+
   background:var(--gold);
-  color:white;
+  color:#FFFFFF;
+
   text-decoration:none;
+  text-align:center;
+  font-size:1rem;
+  font-weight:600;
+
+  border:none;
   border-radius:30px;
-  margin-top:20px;
-  transition:0.3s;
+
+  margin-top:18px;
+  transition:background 0.2s ease;
 }
 
 .btn:hover{
-  opacity:0.9;
+  background:#B89454;
+}
+
+.btn:focus-visible{
+  outline:3px solid var(--sage-dark);
+  outline-offset:3px;
 }
 
 .gallery{
