@@ -107,7 +107,7 @@ ${data.timeline.map(t=>`
   </p>
   
   <p class="bbq-parking">
-  <strong>Parking:</strong> \${data.bbq.parking}
+  <strong>Parking:</strong> ${data.bbq.parking}
   </p>
   
   <p class="bbq-reminder">
