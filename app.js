@@ -66,13 +66,13 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
 
 <h2 id="day">The Big Day</h2>
 
-<div class="timeline">
-
-${data.timeline.map(t=>`
-  <div class="timeline-item">
-    <div class="timeline-time">
-      ${t.time}
-    </div>
+<div class="wedding-timeline-image">
+  <img
+    src="images/wedding-timeline.png"
+    alt="Wedding day timeline showing the order of events"
+    loading="lazy"
+  >
+</div>
 
     <div class="timeline-event">
       ${t.event}
