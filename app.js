@@ -191,7 +191,7 @@ ${data.venue.postcode}
 
 <div class="card hotel-card">
 
-  <h3>🏨 ${data.accommodation.title}</h3>
+  <h3>🛏️ ${data.accommodation.title}</h3>
 
   <p>${data.accommodation.description}</p>
 
