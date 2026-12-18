@@ -1,10 +1,10 @@
- 
+
 /* =========================================
    CHARLOTTE & ALEX WEDDING WEBSITE
-   Main Stylesheet
+   Clean, consistent stylesheet
    ========================================= */
 
-/* 1. Colour palette and design variables */
+/* 1. Design variables */
 
 :root {
   --sage: #93A58A;
@@ -23,9 +23,10 @@
 
   --card-radius: 18px;
   --card-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  --card-border: #EEE8E2;
 }
 
-/* 2. General page styling */
+/* 2. General styling */
 
 * {
   box-sizing: border-box;
@@ -65,59 +66,44 @@ body {
 }
 
 .overlay {
+  width: 100%;
+  max-width: 650px;
+  padding: 35px;
+
   background: rgba(255,255,255,0.55);
   backdrop-filter: blur(3px);
   color: var(--sage-dark);
 
-  padding: 35px;
-  border-radius: 24px;
-  max-width: 650px;
-  width: 100%;
-
   border: 1px solid rgba(147,165,138,0.2);
+  border-radius: 24px;
 }
 
 .hero h1 {
-  font-size: 3.8rem;
-  margin-bottom: 20px;
+  font-size: 3.2rem;
   font-weight: 700;
   line-height: 1.15;
+  margin-bottom: 20px;
 }
 
 .hero h2 {
   color: var(--sage-dark);
-  font-size: 2rem;
+  font-size: 1.6rem;
   margin: 15px 0;
-  opacity: 0.95;
 }
-/* Refined desktop homepage headings */
-@media (min-width:769px){
 
-  .hero h1.couple-names{
-    font-size:3.2rem;
-  }
-
-  .hero h2{
-    font-size:1.6rem;
-  }
-  .count strong{
-    font-size:1.7rem;
-  }
-}
 .hero p {
   margin-top: 10px;
   color: var(--sage-dark);
 }
 
 .hero-message {
-  margin: 20px auto;
   max-width: 500px;
+  margin: 20px auto;
   font-size: 1rem;
   line-height: 1.7;
-  color: var(--sage-dark);
 }
 
-/* 4. Wedding names */
+/* 4. Couple names */
 
 .couple-names {
   display: flex;
@@ -140,7 +126,7 @@ body {
 
 .count strong {
   display: block;
-  font-size: 2.2rem;
+  font-size: 1.7rem;
   line-height: 1.2;
   color: var(--sage-dark);
 }
@@ -149,7 +135,7 @@ body {
   padding: 10px;
 }
 
-/* 6. Main content layout */
+/* 6. Main content */
 
 section,
 .section {
@@ -158,17 +144,15 @@ section,
   padding: 70px 24px;
 }
 
-/* 7. Section headings */
+/* 7. Headings and floral dividers */
 
 h2 {
   color: var(--sage-dark);
   font-size: 2rem;
   font-weight: 700;
-  margin-bottom: 24px;
   line-height: 1.3;
+  margin-bottom: 24px;
 }
-
-/* Sweet pea-inspired section headings */
 
 .section > h2 {
   position: relative;
@@ -187,35 +171,53 @@ h2 {
   background: var(--ivory);
   color: #B47C91;
   padding: 0 14px;
+
   font-size: 20px;
   line-height: 24px;
   font-weight: 400;
 }
 
-/* 8. Standard information cards */
+/* Consistent separation between major sections */
 
-.card {
-  background: var(--white);
-  border-radius: var(--card-radius);
+.section > h2:not(:first-child) {
+  margin-top: 42px;
+}
+
+/* 8. Shared card design */
+
+.card,
+.bbq-card,
+.hotel-card {
+  width: 100%;
+  max-width: none;
+
   padding: 28px;
   margin: 18px 0;
 
+  border-radius: var(--card-radius);
   box-shadow: var(--card-shadow);
-  border: 1px solid #EEE8E2;
+  border: 1px solid var(--card-border);
 }
 
-.card h3 {
+.card {
+  background: var(--white);
+}
+
+.card h3,
+.hotel-card h3 {
   color: var(--sage-dark);
   margin-bottom: 14px;
   line-height: 1.4;
 }
 
-.card p {
+.card p,
+.hotel-card p {
   line-height: 1.75;
   margin-bottom: 16px;
 }
 
-.card p:last-child {
+.card p:last-child,
+.hotel-card p:last-child {
   margin-bottom: 0;
 }
 
@@ -228,19 +230,19 @@ h2 {
 
   min-height: 46px;
   padding: 13px 26px;
+  margin-top: 18px;
 
   background: var(--gold);
   color: var(--white);
+
+  border: none;
+  border-radius: 30px;
 
   text-decoration: none;
   text-align: center;
   font-size: 1rem;
   font-weight: 600;
 
-  border: none;
-  border-radius: 30px;
-
-  margin-top: 18px;
   transition: background 0.2s ease;
 }
 
@@ -253,18 +255,45 @@ h2 {
   outline-offset: 3px;
 }
 
-/* 10. Wedding day timeline */
+/* 10. Illustrated wedding timeline */
+
+.wedding-timeline-image {
+  width: 100%;
+  max-width: none;
+  margin: 18px auto 28px;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.wedding-timeline-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Legacy text timeline styles */
 
 .timeline {
-  margin-top: 20px;
-  margin-bottom: 45px;
+  margin-top: 12px;
+  margin-bottom: 28px;
 }
 
 .timeline-item {
   display: flex;
-  gap: 20px;
-  padding: 18px 20px;
-
+  gap: 16px;
+  padding: 12px 20px;
   border-bottom: 1px solid rgba(0,0,0,0.08);
 }
 
@@ -276,24 +305,25 @@ h2 {
 
 .timeline-event {
   flex: 1;
+  line-height: 1.5;
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
 }
 
 /* 11. Day After BBQ */
 
 .bbq-card {
-  display: block;
-  width: 100%;
-  max-width: none;
-
   background: var(--blush-light);
-  border: 1px solid var(--blush);
-  border-radius: var(--card-radius);
-
-  padding: 28px;
-  margin: 18px 0;
-
+  border-color: var(--blush);
   text-align: center;
-  box-shadow: var(--card-shadow);
+}
+
+.bbq-decoration {
+  font-size: 2.5rem;
+  color: #D99AAE;
+  margin-bottom: 15px;
 }
 
 .bbq-date {
@@ -311,7 +341,6 @@ h2 {
 .bbq-time {
   display: inline-block;
   background: var(--white);
-
   padding: 12px 25px;
   border-radius: 30px;
 
@@ -328,23 +357,23 @@ h2 {
 
 .bbq-location,
 .bbq-parking {
-  margin: 20px auto 0;
   max-width: 650px;
+  margin: 20px auto 0;
   line-height: 1.7;
   color: var(--sage-dark);
 }
 
 .bbq-reminder {
+  margin-top: 20px;
   font-size: 0.9rem;
   color: #666666;
-  margin-top: 20px;
 }
 
 /* 12. Camping and caravanning */
 
 .camping-card {
-  border: 2px solid var(--sage);
   background: #F8FBF7;
+  border: 2px solid var(--sage);
 }
 
 .camping-card ul {
@@ -359,21 +388,11 @@ h2 {
 
 .hotel-card {
   background: var(--ivory);
-  border: 1px solid var(--blush);
-  border-radius: var(--card-radius);
-
-  padding: 30px;
-  margin-top: 30px;
+  border-color: var(--blush);
 }
 
 .hotel-card h3 {
   color: var(--sage-dark);
-  margin-bottom: 15px;
-}
-
-.hotel-card p {
-  line-height: 1.8;
-  margin-bottom: 15px;
 }
 
 /* 14. Photo gallery */
@@ -392,7 +411,7 @@ h2 {
   border-radius: 12px;
 }
 
-/* 15. Frequently Asked Questions */
+/* 15. FAQ */
 
 .faq-section {
   max-width: 900px;
@@ -405,15 +424,15 @@ h2 {
 
   margin-top: 40px;
   margin-bottom: 20px;
-
   padding-bottom: 10px;
+
   border-bottom: 1px solid var(--blush);
 }
 
 details,
 .faq-section details {
   background: var(--white);
-  border: 1px solid #EEE8E2;
+  border: 1px solid var(--card-border);
   border-radius: 12px;
 
   padding: 18px 20px;
@@ -434,7 +453,7 @@ summary,
   line-height: 1.7;
 }
 
-/* 16. Contact email */
+/* 16. Contact */
 
 .contact-email {
   color: var(--sage-dark);
@@ -454,7 +473,7 @@ summary,
   outline-offset: 4px;
 }
 
-/* 17. Main navigation */
+/* 17. Navigation */
 
 .nav {
   position: sticky;
@@ -475,10 +494,10 @@ summary,
 }
 
 .nav-brand {
-  font-weight: 600;
   color: var(--white);
-  text-decoration: none;
+  font-weight: 600;
   font-size: 1.1rem;
+  text-decoration: none;
 }
 
 .nav-links {
@@ -513,8 +532,6 @@ summary,
   padding: 10px;
 }
 
-/* Navigation accessibility */
-
 .nav a:focus-visible,
 .menu-toggle:focus-visible {
   outline: 3px solid var(--gold);
@@ -523,52 +540,58 @@ summary,
 
 /* 18. Footer */
 
-/* Wedding footer */
-
-.wedding-footer{
-  text-align:center;
-  background:var(--sage-light);
-  padding:55px 20px 65px;
-  border-top:1px solid var(--blush);
+.wedding-footer {
+  text-align: center;
+  background: var(--sage-light);
+  padding: 55px 20px 65px;
+  border-top: 1px solid var(--blush);
 }
 
-.wedding-footer h2{
-  color:var(--sage-dark);
-  font-size:2rem;
-  margin:12px 0;
+.wedding-footer h2 {
+  color: var(--sage-dark);
+  font-size: 2rem;
+  margin: 12px 0;
 }
 
-.wedding-footer p{
-  color:var(--sage-dark);
-  margin:6px 0;
+.wedding-footer p {
+  color: var(--sage-dark);
+  margin: 6px 0;
 }
 
-.footer-flower{
-  font-size:2rem;
-  color:#B47C91;
+.footer-flower {
+  font-size: 2rem;
+  color: #B47C91;
 }
 
-.footer-divider{
-  width:90px;
-  height:1px;
-  background:var(--blush);
-  margin:24px auto;
+.footer-divider {
+  width: 90px;
+  height: 1px;
+  background: var(--blush);
+  margin: 24px auto;
 }
 
-.footer-message{
-  font-size:0.9rem;
-  font-style:italic;
+.footer-message {
+  font-size: 0.9rem;
+  font-style: italic;
 }
 
-/* 19. Desktop navigation */
+/* 19. Desktop */
 
 @media (min-width:769px) {
+
   .nav-header {
     display: none;
   }
+
+  .wedding-timeline-image {
+    width: 50%;
+    max-width: 500px;
+    margin: 25px auto 40px;
+  }
+
 }
 
-/* 20. Mobile layout */
+/* 20. Mobile */
 
 @media (max-width:768px) {
 
@@ -581,14 +604,18 @@ summary,
     font-size: 1.7rem;
   }
 
-@media (max-width:768px) {
   .section > h2 {
     padding-bottom: 22px;
     margin-bottom: 30px;
   }
-}
 
-  .card {
+  .section > h2:not(:first-child) {
+    margin-top: 32px;
+  }
+
+  .card,
+  .bbq-card,
+  .hotel-card {
     padding: 22px;
   }
 
@@ -603,16 +630,6 @@ summary,
     padding: 25px 20px;
   }
 
-  .hero h1 {
-    font-size: 2.5rem;
-  }
-
-  .hero h2 {
-    font-size: 1.7rem;
-  }
-
-  /* Stack Charlotte, & and Alex */
-
   .hero h1.couple-names {
     display: flex;
     flex-direction: column;
@@ -620,6 +637,7 @@ summary,
     justify-content: center;
 
     gap: 0;
+    font-size: 2.5rem;
     line-height: 1.15;
   }
 
@@ -634,28 +652,39 @@ summary,
     margin: 8px 0;
   }
 
-  /* Mobile timeline */
+  .hero h2 {
+    font-size: 1.7rem;
+  }
+
+  .count strong {
+    font-size: 1.8rem;
+  }
+
+  /* Timeline */
+
+  .wedding-timeline-image {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px auto 30px;
+  }
 
   .timeline-item {
     flex-direction: column;
-    gap: 5px;
+    gap: 2px;
+    padding: 10px 16px;
   }
 
   .timeline-time {
     min-width: auto;
   }
 
-  /* Mobile BBQ */
-
-  .bbq-card {
-  padding: 22px;
-}
+  /* BBQ */
 
   .bbq-card h3 {
     font-size: 1.6rem;
   }
 
-  /* Mobile FAQ */
+  /* FAQ */
 
   .faq-section h3 {
     font-size: 1.3rem;
@@ -726,70 +755,17 @@ summary,
   }
 
 }
-/* Refined mobile countdown */
 
-@media (max-width:768px){
-  .count strong{
-    font-size:1.8rem;
-  }
-}
-/* Illustrated wedding timeline */
+/* 22. Reduced motion preference */
 
-.wedding-timeline-image{
-  max-width:650px;
-  margin:25px auto 40px;
-}
+@media (prefers-reduced-motion:reduce) {
 
-.wedding-timeline-image img{
-  display:block;
-  width:100%;
-  height:auto;
-  border-radius:18px;
-  box-shadow:var(--card-shadow);
-}
-
-@media(max-width:768px){
-  .wedding-timeline-image{
-    max-width:100%;
-    margin:20px auto 30px;
-  }
-}
-/* Smaller illustrated timeline on desktop */
-
-@media (min-width:769px){
-
-  .wedding-timeline-image{
-    width:50%;
-    max-width:500px;
-    margin:25px auto 40px;
+  html {
+    scroll-behavior: auto;
   }
 
-  .wedding-timeline-image img{
-    display:block;
-    width:100%;
-    height:auto;
-    max-height:none;
-    object-fit:contain;
-    border:none;
-    border-radius:0;
-    box-shadow:none;
+  .btn {
+    transition: none;
   }
 
-}
-/* Seamless wedding timeline */
-
-.wedding-timeline-image{
-  background:transparent;
-  border:none;
-  border-radius:0;
-  box-shadow:none;
-  padding:0;
-}
-
-.wedding-timeline-image img{
-  display:block;
-  border:none;
-  border-radius:0;
-  box-shadow:none;
-  background:transparent;
 }
