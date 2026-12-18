@@ -314,8 +314,15 @@ h2 {
 
 /* 11. Day After BBQ */
 /* The Day After - Sea Swim */
-/* Delicate outline wave */
+/* Full-width descriptions in Day After cards */
 
+.sea-swim-description,
+.bbq-description {
+  width: 100%;
+  max-width: none;
+  margin: 12px 0;
+  line-height: 1.7;
+}
 .sea-swim-card {
   background: #EAF4F1;
   border: 1px solid #B8D3C8;
@@ -341,12 +348,6 @@ h2 {
   border-radius: 30px;
   font-weight: 600;
   margin: 15px 0;
-}
-
-.sea-swim-description {
-  max-width: 600px;
-  margin: 15px auto;
-  line-height: 1.8;
 }
 
 @media (max-width:768px) {
@@ -387,12 +388,6 @@ h2 {
   font-weight: 600;
   color: var(--sage-dark);
   margin: 15px 0;
-}
-
-.bbq-description {
-  max-width: 600px;
-  margin: 20px auto;
-  line-height: 1.8;
 }
 
 .bbq-location,
