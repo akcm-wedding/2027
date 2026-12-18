@@ -514,14 +514,41 @@ summary,
 
 /* 18. Footer */
 
-footer {
-  text-align: center;
-  padding: 60px 20px 100px;
+/* Wedding footer */
+
+.wedding-footer{
+  text-align:center;
+  background:var(--sage-light);
+  padding:55px 20px 65px;
+  border-top:1px solid var(--blush);
 }
 
-footer h2 {
-  color: var(--sage-dark);
-  margin-bottom: 15px;
+.wedding-footer h2{
+  color:var(--sage-dark);
+  font-size:2rem;
+  margin:12px 0;
+}
+
+.wedding-footer p{
+  color:var(--sage-dark);
+  margin:6px 0;
+}
+
+.footer-flower{
+  font-size:2rem;
+  color:#B47C91;
+}
+
+.footer-divider{
+  width:90px;
+  height:1px;
+  background:var(--blush);
+  margin:24px auto;
+}
+
+.footer-message{
+  font-size:0.9rem;
+  font-style:italic;
 }
 
 /* 19. Desktop navigation */
