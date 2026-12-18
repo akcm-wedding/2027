@@ -313,7 +313,51 @@ h2 {
 }
 
 /* 11. Day After BBQ */
+/* The Day After - Sea Swim */
 
+.sea-swim-card {
+  background: #EAF4F1;
+  border: 1px solid #B8D3C8;
+  text-align: center;
+}
+
+.sea-swim-decoration {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.sea-swim-card h3 {
+  color: var(--sage-dark);
+  font-size: 1.8rem;
+  margin-bottom: 14px;
+}
+
+.sea-swim-date {
+  color: var(--sage-dark);
+  font-weight: 600;
+}
+
+.sea-swim-time {
+  display: inline-block;
+  background: var(--white);
+  color: var(--sage-dark);
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin: 15px 0;
+}
+
+.sea-swim-description {
+  max-width: 600px;
+  margin: 15px auto;
+  line-height: 1.8;
+}
+
+@media (max-width:768px) {
+  .sea-swim-card h3 {
+    font-size: 1.6rem;
+  }
+}
 .bbq-card {
   background: var(--blush-light);
   border-color: var(--blush);
