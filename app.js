@@ -75,7 +75,23 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
 </div>
 
 <h2 id="bbq">The Day After</h2>
+<div class="card sea-swim-card">
 
+  <div class="sea-swim-decoration">🌊</div>
+
+  <h3>${data.seaSwim.title}</h3>
+
+  <p class="sea-swim-date">${data.seaSwim.date}</p>
+
+  <div class="sea-swim-time">
+    ${data.seaSwim.time}
+  </div>
+
+  <p class="sea-swim-description">
+    ${data.seaSwim.description}
+  </p>
+
+</div>
 <div class="bbq-card">
 
   <div class="bbq-decoration">❀</div>
