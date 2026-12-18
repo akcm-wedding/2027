@@ -281,19 +281,19 @@ h2 {
 /* 11. Day After BBQ */
 
 .bbq-card {
+  display: block;
+  width: 100%;
+  max-width: none;
+
   background: var(--blush-light);
   border: 1px solid var(--blush);
-  border-radius: 24px;
-  padding: 30px 25px;
+  border-radius: var(--card-radius);
+
+  padding: 28px;
+  margin: 18px 0;
+
   text-align: center;
-  margin: 25px auto 50px;
-  max-width: 900px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
-}
-.bbq-decoration {
-  font-size: 2.5rem;
-  color: #D99AAE;
-  margin-bottom: 15px;
+  box-shadow: var(--card-shadow);
 }
 
 .bbq-date {
