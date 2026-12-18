@@ -809,3 +809,18 @@ summary,
   }
 
 }
+/* Consistent alignment for Day After cards */
+
+.sea-swim-description,
+.bbq-description,
+.bbq-location,
+.bbq-parking {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.sea-swim-time,
+.bbq-time {
+  margin-left: 0;
+  margin-right: 0;
+}
