@@ -361,12 +361,6 @@ h2 {
   text-align: left;
 }
 
-.bbq-decoration {
-  font-size: 2.5rem;
-  color: #D99AAE;
-  margin-bottom: 15px;
-}
-
 .bbq-date {
   color: var(--sage-dark);
   font-weight: 600;
