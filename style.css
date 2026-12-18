@@ -733,3 +733,24 @@ summary,
     font-size:1.8rem;
   }
 }
+/* Illustrated wedding timeline */
+
+.wedding-timeline-image{
+  max-width:650px;
+  margin:25px auto 40px;
+}
+
+.wedding-timeline-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:18px;
+  box-shadow:var(--card-shadow);
+}
+
+@media(max-width:768px){
+  .wedding-timeline-image{
+    max-width:100%;
+    margin:20px auto 30px;
+  }
+}
