@@ -231,7 +231,7 @@ ${data.venue.postcode}
 
   <h3>🚗 Travel & Parking</h3>
 
-  ${data.faq.slice(5,8).map(f=>`
+  ${data.faq.slice(5,7).map(f=>`
     <details>
       <summary>${f.question}</summary>
       <p>${f.answer}</p>
@@ -240,7 +240,7 @@ ${data.venue.postcode}
 
   <h3>🏕 Accommodation</h3>
 
-  ${data.faq.slice(8,13).map(f=>`
+  ${data.faq.slice(7,12).map(f=>`
     <details>
       <summary>${f.question}</summary>
       <p>${f.answer}</p>
@@ -249,7 +249,7 @@ ${data.venue.postcode}
 
   <h3>🍖 The Day After BBQ</h3>
 
-  ${data.faq.slice(13,16).map(f=>`
+  ${data.faq.slice(12,15).map(f=>`
     <details>
       <summary>${f.question}</summary>
       <p>${f.answer}</p>
@@ -258,7 +258,7 @@ ${data.venue.postcode}
 
   <h3>🎁 Wedding Gifts</h3>
 
-  ${data.faq.slice(16,17).map(f=>`
+  ${data.faq.slice(15,16).map(f=>`
     <details>
       <summary>${f.question}</summary>
       <p>${f.answer}</p>
