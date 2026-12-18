@@ -773,3 +773,20 @@ summary,
   }
 
 }
+/* Seamless wedding timeline */
+
+.wedding-timeline-image{
+  background:transparent;
+  border:none;
+  border-radius:0;
+  box-shadow:none;
+  padding:0;
+}
+
+.wedding-timeline-image img{
+  display:block;
+  border:none;
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+}
