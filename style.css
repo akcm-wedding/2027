@@ -1,645 +1,73 @@
-/* Charlotte & Alex - Wedding Colours */
+/* =========================================
+   CHARLOTTE & ALEX WEDDING WEBSITE
+   Main Stylesheet
+   ========================================= */
 
-:root{
-  --sage:#93A58A;
-  --sage-dark:#596B50;
-  --sage-light:#F3F7F1;
+/* 1. Colour palette and design variables */
 
-  --blush:#E8C9D2;
-  --blush-light:#F9EDF0;
+:root {
+  --sage: #93A58A;
+  --sage-dark: #596B50;
+  --sage-light: #F3F7F1;
 
-  --ivory:#FAF8F5;
-  --gold:#C9A86A;
+  --blush: #E8C9D2;
+  --blush-light: #F9EDF0;
 
-  --text:#333333;
-  --white:#FFFFFF;
+  --ivory: #FAF8F5;
+  --gold: #C9A86A;
+  --gold-dark: #B89454;
 
-  --card-radius:18px;
-  --card-shadow:0 4px 16px rgba(0,0,0,0.06);
-}
-
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:Arial,sans-serif;
-  background:var(--ivory);
-  color:var(--text);
-  line-height:1.6;
-}
-
-.hero{
-  min-height:100vh;
-
-background-image:url("images/hero.jpg");
-background-size:100% auto;
-background-position:center top;
-background-repeat:no-repeat;
-background-color:#FAF8F5;
-
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:20px;
-}
-
-
-.overlay{
-  background:rgba(255,255,255,0.55);
-  backdrop-filter:blur(3px);
-  color:#596b50;
-  padding:35px;
-  border-radius:24px;
-  max-width:650px;
-  border:1px solid rgba(147,165,138,0.2);
-}
-
-.hero-message{
-  margin:20px auto;
-  max-width:500px;
-  font-size:1rem;
-  line-height:1.7;
-  color:#596b50;
-}
-
-.hero p{
-  margin-top:10px;
-}
-
-.hero h1{
-  font-size:3.8rem;
-  margin-bottom:20px;
-  font-weight:700;
-}
-
-.hero h2{
-  color:#596b50;
-  font-size:2rem;
-  margin-top:15px;
-  margin-bottom:15px;
-  opacity:0.95;
-}
-
-.countdown{
-  margin-top:20px;
-  font-size:1.2rem;
-}
-
-/* Consistent section spacing */
-section{
-  max-width:1100px;
-  margin:0 auto;
-  padding:70px 24px;
-}
-
-/* Consistent content spacing */
-.card p{
-  line-height:1.75;
-  margin-bottom:16px;
-}
-
-.card h3{
-  color:var(--sage-dark);
-  margin-bottom:14px;
-}
-
-@media(max-width:768px){
-
-  section{
-    padding:45px 20px;
-  }
-
-  .card{
-    padding:22px;
-  }
-
-  h2{
-    font-size:1.7rem;
-  }
-
-}
-
-/* Section headings */
-h2{
-  color:var(--sage-dark);
-  font-size:2rem;
-  font-weight:700;
-  margin-bottom:24px;
-  line-height:1.3;
-}
-/* Delicate blush-pink heading dividers */
-section h2{
-  padding-bottom:14px;
-  border-bottom:1px solid var(--blush);
-  margin-bottom:30px;
-}
-/* Standard wedding information cards */
-.card{
-  background:var(--white);
-  border-radius:var(--card-radius);
-  padding:28px;
-  margin:18px 0;
-  box-shadow:var(--card-shadow);
-  border:1px solid #EEE8E2;
-}
-
-.card h3{
-  color:var(--sage);
-  margin-bottom:10px;
-}
-
-.card p{
-  margin-bottom:12px;
-}
-
-/* Contact Email */
-
-.contact-email{
-  color:#596b50;
-  font-weight:600;
-  text-decoration:none;
-  font-size:1.1rem;
-  overflow-wrap:anywhere;
-}
-
-.contact-email:hover{
-  color:#c9a86a;
-  text-decoration:underline;
-}
-
-.contact-email:focus-visible{
-  outline:3px solid #c9a86a;
-  outline-offset:4px;
-}
-
-/* Day After BBQ */
-
-.bbq-card{
-  background:#f9edf0;
-  border:1px solid #e8c9d2;
-  border-radius:24px;
-  padding:30px 25px;
-  text-align:center;
-  margin:25px 0 50px;
-  box-shadow:0 8px 25px rgba(0,0,0,0.06);
-}
-
-.bbq-decoration{
-  font-size:2.5rem;
-  color:#d99aae;
-  margin-bottom:15px;
-}
-
-.bbq-date{
-  color:#7e9270;
-  font-weight:600;
-  letter-spacing:1px;
-}
-
-.bbq-card h3{
-  font-size:2rem;
-  color:#7e9270;
-  margin:15px 0;
-}
-
-.bbq-time{
-  display:inline-block;
-  background:white;
-  padding:12px 25px;
-  border-radius:30px;
-  font-weight:600;
-  color:#7e9270;
-  margin:15px 0;
-}
-
-.bbq-description{
-  max-width:600px;
-  margin:20px auto;
-  line-height:1.8;
-}
-
-.bbq-location{
-  margin-top:20px;
-  line-height:1.7;
-  color:#596b50;
-}
-
-.bbq-parking{
-  margin-top:20px;
-  line-height:1.7;
-  color:#596b50;
-}
-
-.bbq-reminder{
-  font-size:0.9rem;
-  color:#666;
-  margin-top:20px;
-}
-
-@media(max-width:768px){
-  .bbq-card{
-    padding:30px 20px;
-  }
-
-  .bbq-card h3{
-    font-size:1.6rem;
-  }
-}
-.timeline{
-  margin-top:20px;
-}
-
-.timeline-item{
-  display:flex;
-  gap:20px;
-  padding:18px 20px;
-  border-bottom:1px solid rgba(0,0,0,.08);
-}
-
-.timeline-time{
-  min-width:120px;
-  font-weight:700;
-  color:var(--sage);
-}
-
-.timeline-event{
-  flex:1;
-}
-
-@media (max-width:768px){
-
-  .timeline-item{
-    flex-direction:column;
-    gap:5px;
-  }
-
-  .timeline-time{
-    min-width:auto;
-  }
-
-}
-
-.camping-card{
-  border:2px solid var(--sage);
-  background:#f8fbf7;
-}
-/* Spacing between camping facilities and notes */
-
-.camping-card ul{
-  margin-bottom:30px;
-}
-.hotel-card{
-  background:#faf8f5;
-  border:1px solid #e8c9d2;
-  border-radius:18px;
-  padding:30px;
-  margin-top:30px;
-}
-
-.hotel-card h3{
-  color:#596b50;
-  margin-bottom:15px;
-}
-
-.hotel-card p{
-  line-height:1.8;
-  margin-bottom:15px;
-}
-
-/* Wedding buttons */
-.btn{
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  min-height:46px;
-  padding:13px 26px;
-
-  background:var(--gold);
-  color:#FFFFFF;
-
-  text-decoration:none;
-  text-align:center;
-  font-size:1rem;
-  font-weight:600;
-
-  border:none;
-  border-radius:30px;
-
-  margin-top:18px;
-  transition:background 0.2s ease;
-}
-
-.btn:hover{
-  background:#B89454;
-}
-
-.btn:focus-visible{
-  outline:3px solid var(--sage-dark);
-  outline-offset:3px;
-}
-
-.gallery{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:15px;
-}
-
-.gallery img{
-  width:100%;
-  border-radius:12px;
-  display:block;
-}
-
-details{
-  background:white;
-  padding:15px;
-  border-radius:10px;
-  margin-bottom:10px;
-}
-
-summary{
-  cursor:pointer;
-  font-weight:bold;
-}
-
-/* FAQ Categories */
-
-.faq-section{
-  max-width:900px;
-  margin:30px auto;
-}
-
-.faq-section h3{
-  color:var(--sage);
-  font-size:1.5rem;
-  margin-top:40px;
-  margin-bottom:20px;
-  padding-bottom:10px;
-  border-bottom:1px solid var(--pink);
-}
-
-.faq-section details{
-  background:white;
-  border:1px solid #eee8e2;
-  border-radius:12px;
-  padding:18px 20px;
-  margin-bottom:12px;
-  box-shadow:0 3px 10px rgba(0,0,0,0.04);
-}
-
-.faq-section summary{
-  cursor:pointer;
-  font-weight:600;
-  color:#596b50;
-}
-
-.faq-section details p{
-  margin-top:15px;
-  line-height:1.7;
-}
-
-@media(max-width:768px){
-
-  .faq-section h3{
-    font-size:1.3rem;
-  }
-
-  .faq-section details{
-    padding:15px;
-  }
-
-}
-
-
-footer{
-  text-align:center;
-  padding:60px 20px 120px;
-}
-
-/* Main Navigation */
-
-.nav{
-  position:sticky;
-  top:0;
-  width:100%;
-  background:#93a58a;
-  box-shadow:0 2px 10px rgba(0,0,0,0.08);
-  z-index:1000;
-  padding:12px 20px;
-}
-
-.nav-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-
-.nav-brand{
-  font-weight:600;
-  color:white;
-  text-decoration:none;
-  font-size:1.1rem;
-}
-
-.nav-links{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:20px;
-}
-
-.nav-links a{
-  color:white;
-  text-decoration:none;
-  font-size:0.9rem;
-  padding:8px 4px;
-}
-
-.nav-links a:hover{
-  color:#c9a86a;
-}
-
-.menu-toggle{
-  display:none;
-  background:none;
-  border:none;
-  color:white;
-  font-size:1.1rem;
-  font-weight:600;
-  cursor:pointer;
-  padding:10px;
-}
-
-/* Desktop */
-
-@media(min-width:769px){
-
-  .nav-header{
-    display:none;
-  }
-
-}
-
-/* Mobile */
-
-@media(max-width:768px){
-
-  .nav{
-    padding:10px 16px;
-  }
-
-  .menu-toggle{
-    display:block;
-  }
+  --text: #333333;
+  --white: #FFFFFF;
 
-  .nav-links{
-    display:none;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-    padding:15px 0;
-    max-height:70vh;
-    overflow-y:auto;
-  }
-
-  .nav-links.active{
-    display:flex;
-  }
-
-  .nav-links a{
-    padding:13px 15px;
-    border-bottom:1px solid #eee8e2;
-    font-size:1rem;
-  }
-
- .nav-links a:hover{
-  background:#7e9270;
-  color:white;
-}
-
+  --card-radius: 18px;
+  --card-shadow: 0 4px 16px rgba(0,0,0,0.06);
 }
-
-/* Navigation accessibility */
-
-.nav a:focus-visible,
-.menu-toggle:focus-visible{
-  outline:3px solid #c9a86a;
-  outline-offset:3px;
-}
-
-html{
-  scroll-padding-top:85px;
-}
-
-@media (max-width:768px){
-  
-  .hero{
-    background-size:100% auto;
-    background-position:center top;
-  }
-  
-  .hero h1{
-    font-size:2.2rem;
-  }
 
-  .hero-overlay{
-    padding:25px;
-  }
+/* 2. General page styling */
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-/* Wedding names - desktop */
 
-.couple-names{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:12px;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
 }
 
-/* Wedding names - mobile */
-
-@media(max-width:768px){
-
-  .couple-names{
-    flex-direction:column;
-    gap:0;
-    line-height:1.15;
-  }
-
-  .couple-names span{
-    display:block;
-  }
-
-  .couple-names .ampersand{
-    font-size:0.65em;
-    margin:8px 0;
-  }
-
+body {
+  font-family: Arial, sans-serif;
+  background: var(--ivory);
+  color: var(--text);
+  line-height: 1.6;
 }
-/* Mobile wedding names */
-
-@media screen and (max-width:768px){
 
-  .hero h1.couple-names{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:0;
-    font-size:2.5rem;
-    line-height:1.15;
-  }
+/* 3. Homepage hero */
 
-  .hero h1.couple-names span{
-    display:block;
-    width:100%;
-    text-align:center;
-  }
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
 
-  .hero h1.couple-names .ampersand{
-    font-size:0.65em;
-    margin:8px 0;
-  }
+  background-image: url("images/hero.jpg");
+  background-size: 100% auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: var(--ivory);
 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
 }
-/* Force wedding names onto separate lines on mobile */
 
-@media screen and (max-width:768px){
+.overlay {
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(3px);
+  color: var(--sage-dark);
 
-  .hero .couple-names{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    gap:0;
-  }
-
-  .hero .couple-names span{
-    display:block;
-    width:100%;
-    text-align:center;
-  }
-
-  .hero .couple-names .ampersand{
-    font-size:0.65em;
-    margin:8px 0;
-  }
-
-}
-/* Mobile section dividers */
-@media(max-width:768px){
-
-  .section h2{
-    padding-bottom:12px;
-    margin-bottom:24px;
-  }
-  
-}
+  padding: 35px;
+  border-radius: 24px;
+  max-width: 650px;
