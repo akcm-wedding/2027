@@ -101,7 +101,11 @@ ${data.timeline.map(t=>`
   <p class="bbq-description">
     ${data.bbq.description}
   </p>
-
+  
+  <p class="bbq-location">
+  <strong>Location:</strong> ${data.bbq.location}
+  </p>
+  
   <p class="bbq-reminder">
     Please let us know if you'll be joining us
     when completing your wedding RSVP.
