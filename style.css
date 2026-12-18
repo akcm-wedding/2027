@@ -545,10 +545,12 @@ footer h2 {
     font-size: 1.7rem;
   }
 
+@media (max-width:768px) {
   .section > h2 {
-    padding-bottom: 12px;
-    margin-bottom: 24px;
+    padding-bottom: 22px;
+    margin-bottom: 30px;
   }
+}
 
   .card {
     padding: 22px;
