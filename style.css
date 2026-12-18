@@ -191,8 +191,8 @@ h2 {
   width: 100%;
   max-width: none;
 
-  padding: 28px;
-  margin: 18px 0;
+  padding: 20px;
+  margin: 14px 0;
 
   border-radius: var(--card-radius);
   box-shadow: var(--card-shadow);
