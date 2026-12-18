@@ -319,7 +319,7 @@ h2 {
 .sea-swim-card {
   background: #EAF4F1;
   border: 1px solid #B8D3C8;
-  text-align: center;
+  text-align: left;
 }
 
 .sea-swim-card h3 {
@@ -357,7 +357,7 @@ h2 {
 .bbq-card {
   background: var(--blush-light);
   border-color: var(--blush);
-  text-align: center;
+  text-align: left;
 }
 
 .bbq-decoration {
