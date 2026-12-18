@@ -100,7 +100,9 @@ body {
   .hero h2{
     font-size:1.6rem;
   }
-
+  .count strong{
+    font-size:1.7rem;
+  }
 }
 .hero p {
   margin-top: 10px;
