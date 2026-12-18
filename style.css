@@ -754,13 +754,13 @@ summary,
     margin:20px auto 30px;
   }
 }
-/* Smaller illustrated timeline on desktop only */
+/* Smaller illustrated timeline on desktop */
 
-@media (min-width:769px) {
+@media (min-width:769px){
 
   .wedding-timeline-image{
-    width:75%;
-    max-width:750px;
+    width:50%;
+    max-width:500px;
     margin:25px auto 40px;
   }
 
@@ -770,6 +770,9 @@ summary,
     height:auto;
     max-height:none;
     object-fit:contain;
+    border:none;
+    border-radius:0;
+    box-shadow:none;
   }
 
 }
