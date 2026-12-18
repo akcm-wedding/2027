@@ -92,8 +92,6 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
 </div>
 <div class="bbq-card">
 
-  <div class="bbq-decoration">❀</div>
-
   <p class="bbq-date">
     ${data.bbq.date}
   </p>
