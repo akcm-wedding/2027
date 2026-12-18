@@ -74,14 +74,6 @@ fetch("data/content.json").then(r=>r.json()).then(data=>{const target=new Date(d
   >
 </div>
 
-    <div class="timeline-event">
-      ${t.event}
-    </div>
-  </div>
-`).join('')}
-
-</div>
-
 <h2 id="bbq">The Day After</h2>
 
 <div class="bbq-card">
