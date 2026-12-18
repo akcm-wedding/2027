@@ -90,7 +90,18 @@ body {
   margin: 15px 0;
   opacity: 0.95;
 }
+/* Refined desktop homepage headings */
+@media (min-width:769px){
 
+  .hero h1.couple-names{
+    font-size:3.2rem;
+  }
+
+  .hero h2{
+    font-size:1.6rem;
+  }
+
+}
 .hero p {
   margin-top: 10px;
   color: var(--sage-dark);
