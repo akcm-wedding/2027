@@ -271,9 +271,14 @@ ${data.venue.postcode}
 
 <h2 id="contact">Contact</h2><div class='card'><a href="mailto:${data.contact.email}" class="contact-email">
   📧 ${data.contact.email}
-</a></div></div><footer><h2>${data.couple}</h2><p>Froginwell Vineyard • 12 June 2027</p>
-
-</footer>`;
+</a></div></div>{`<footer class="wedding-footer">
+  <div class="footer-flower">❀</div>
+  <h2>\${data.couple}</h2>
+  <p>12 June 2027</p>
+  <p>Froginwell Vineyard</p>
+  <div class="footer-divider"></div>
+  <p class="footer-message">\${data.footer.line}</p>
+</footer>`};
 
 // Mobile hamburger menu
 
